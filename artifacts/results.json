@@ -1,0 +1,195 @@
+{
+  "audit": {
+    "windows": 10299,
+    "features": 561,
+    "subjects": 30,
+    "train_subjects": 21,
+    "test_subjects": 9,
+    "repeated_feature_names": 84,
+    "duplicate_windows": 0,
+    "windows_per_subject_min": 281,
+    "windows_per_subject_max": 409
+  },
+  "kpis": {
+    "lightgbm_shuffled_accuracy": 99.23,
+    "lightgbm_grouped_accuracy": 95.37,
+    "logistic_grouped_accuracy": 95.81,
+    "worst_test_subject_accuracy": 86.4,
+    "calibration_0": 94.05,
+    "calibration_5": 94.05,
+    "calibration_20": 94.48
+  },
+  "schemes": [
+    {
+      "model": "logistic",
+      "scheme": "Shuffled windows (5-fold)",
+      "accuracy_pct": 98.46,
+      "macro_f1_pct": 98.53
+    },
+    {
+      "model": "logistic",
+      "scheme": "Grouped by subject (5-fold)",
+      "accuracy_pct": 95.81,
+      "macro_f1_pct": 95.78
+    },
+    {
+      "model": "logistic",
+      "scheme": "Official split (21 / 9 subjects)",
+      "accuracy_pct": 95.52,
+      "macro_f1_pct": 95.5
+    },
+    {
+      "model": "lightgbm",
+      "scheme": "Shuffled windows (5-fold)",
+      "accuracy_pct": 99.23,
+      "macro_f1_pct": 99.26
+    },
+    {
+      "model": "lightgbm",
+      "scheme": "Grouped by subject (5-fold)",
+      "accuracy_pct": 95.37,
+      "macro_f1_pct": 95.31
+    },
+    {
+      "model": "lightgbm",
+      "scheme": "Official split (21 / 9 subjects)",
+      "accuracy_pct": 94.13,
+      "macro_f1_pct": 94.05
+    }
+  ],
+  "subjects": [
+    {
+      "subject": 10,
+      "windows": 294,
+      "accuracy_pct": 86.4
+    },
+    {
+      "subject": 9,
+      "windows": 288,
+      "accuracy_pct": 91.3
+    },
+    {
+      "subject": 12,
+      "windows": 320,
+      "accuracy_pct": 94.4
+    },
+    {
+      "subject": 20,
+      "windows": 354,
+      "accuracy_pct": 95.5
+    },
+    {
+      "subject": 4,
+      "windows": 317,
+      "accuracy_pct": 96.2
+    },
+    {
+      "subject": 18,
+      "windows": 364,
+      "accuracy_pct": 96.4
+    },
+    {
+      "subject": 2,
+      "windows": 302,
+      "accuracy_pct": 99.0
+    },
+    {
+      "subject": 13,
+      "windows": 327,
+      "accuracy_pct": 99.1
+    },
+    {
+      "subject": 24,
+      "windows": 381,
+      "accuracy_pct": 99.5
+    }
+  ],
+  "confusion": [
+    {
+      "true": "downstairs",
+      "downstairs": 394,
+      "lying": 0,
+      "sitting": 0,
+      "standing": 2,
+      "upstairs": 18,
+      "walking": 6
+    },
+    {
+      "true": "lying",
+      "downstairs": 0,
+      "lying": 533,
+      "sitting": 0,
+      "standing": 4,
+      "upstairs": 0,
+      "walking": 0
+    },
+    {
+      "true": "sitting",
+      "downstairs": 0,
+      "lying": 1,
+      "sitting": 430,
+      "standing": 58,
+      "upstairs": 2,
+      "walking": 0
+    },
+    {
+      "true": "standing",
+      "downstairs": 0,
+      "lying": 0,
+      "sitting": 14,
+      "standing": 518,
+      "upstairs": 0,
+      "walking": 0
+    },
+    {
+      "true": "upstairs",
+      "downstairs": 1,
+      "lying": 0,
+      "sitting": 0,
+      "standing": 0,
+      "upstairs": 447,
+      "walking": 23
+    },
+    {
+      "true": "walking",
+      "downstairs": 3,
+      "lying": 0,
+      "sitting": 0,
+      "standing": 0,
+      "upstairs": 0,
+      "walking": 493
+    }
+  ],
+  "calibration": [
+    {
+      "windows_per_activity": 0,
+      "labelled_seconds_per_activity": 0.0,
+      "accuracy_pct": 94.05,
+      "macro_f1_pct": 93.99
+    },
+    {
+      "windows_per_activity": 2,
+      "labelled_seconds_per_activity": 3.8,
+      "accuracy_pct": 94.0,
+      "macro_f1_pct": 93.93
+    },
+    {
+      "windows_per_activity": 5,
+      "labelled_seconds_per_activity": 7.7,
+      "accuracy_pct": 94.05,
+      "macro_f1_pct": 93.95
+    },
+    {
+      "windows_per_activity": 10,
+      "labelled_seconds_per_activity": 14.1,
+      "accuracy_pct": 94.0,
+      "macro_f1_pct": 93.94
+    },
+    {
+      "windows_per_activity": 20,
+      "labelled_seconds_per_activity": 26.9,
+      "accuracy_pct": 94.48,
+      "macro_f1_pct": 94.51
+    }
+  ]
+}
